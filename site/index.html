@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -10,9 +10,13 @@
         <link rel="shortcut icon" href="img/favicon.ico">
         <title>ElectricalWireSizes</title>
         <link href="css/bootstrap.min.css" rel="stylesheet">
-        <link href="css/font-awesome.min.css" rel="stylesheet">
+        <link href="css/fontawesome.min.css" rel="stylesheet">
+        <link href="css/brands.min.css" rel="stylesheet">
+        <link href="css/solid.min.css" rel="stylesheet">
+        <link href="css/v4-font-face.min.css" rel="stylesheet">
         <link href="css/base.css" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/atelier-forest-light.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/scilab.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/lisp.min.js"></script>
@@ -34,7 +38,7 @@
             <div class="container">
                 <a class="navbar-brand" href=".">ElectricalWireSizes</a>
                 <!-- Expander button -->
-                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-collapse">
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -42,39 +46,72 @@
                 <div id="navbar-collapse" class="navbar-collapse collapse">
                         <!-- Main navigation -->
                         <ul class="nav navbar-nav">
-                            <li class="navitem active">
-                                <a href="." class="nav-link">Inicio</a>
+                            <li class="nav-item">
+                                <a href="." class="nav-link active" aria-current="page">Inicio</a>
                             </li>
-                            <li class="dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Cursos <b class="caret"></b></a>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Libro</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="ews130ci/" class="dropdown-item">ElectricalWireSizes</a>
+    <a href="https://play.google.com/store/books/details/?id=DKZ9EQAAQBAJ" class="dropdown-item">Digital ElectricalWireSizes 0.1.31</a>
 </li>
                                     
 <li>
-    <a href="faq/" class="dropdown-item">Preguntas frecuentes</a>
+    <a href="https://www.amazon.com.mx/ElectricalWireSizes-0-1-31-Dimensionamiento-Circuitos-Alimentadores/dp/6072964648/" class="dropdown-item">Impreso ElectricalWireSizes 0.1.31</a>
 </li>
                                 </ul>
                             </li>
-                            <li class="navitem">
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Tutorial</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="tutorial_ews0131/01/" class="dropdown-item">¿Qué es python?</a>
+</li>
+                                    
+<li>
+    <a href="tutorial_ews0131/02/" class="dropdown-item">Instalación de Python</a>
+</li>
+                                    
+<li>
+    <a href="tutorial_ews0131/03/" class="dropdown-item">Alternativas para usar Python 3</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Documentos</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="01/" class="dropdown-item">Dimensionamiento del calibre eléctrico</a>
+</li>
+                                    
+<li>
+    <a href="02/" class="dropdown-item">GFCI / AFCI</a>
+</li>
+                                    
+<li>
+    <a href="03/" class="dropdown-item">Dimensionamiento y protección del cableado eléctrico</a>
+</li>
+                                    
+<li>
+    <a href="04/" class="dropdown-item">Potencia en sistemas eléctricos de corriente alterna</a>
+</li>
+                                    
+<li>
+    <a href="05/" class="dropdown-item">460-8 Conductores para banco de capacitores</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
                                 <a href="https://ko-fi.com/jacometoss#" class="nav-link">Donar</a>
-                            </li>
-                            <li class="dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Documentos <b class="caret"></b></a>
-                                <ul class="dropdown-menu">
-                                    
-<li>
-    <a href="gfci_afci/" class="dropdown-item">GFCI / AFCI</a>
-</li>
-                                </ul>
                             </li>
                         </ul>
 
-                    <ul class="nav navbar-nav ml-auto">
+                    <ul class="nav navbar-nav ms-md-auto">
                         <li class="nav-item">
-                            <a href="#" class="nav-link" data-toggle="modal" data-target="#mkdocs_search_modal">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
                                 <i class="fa fa-search"></i> Search
                             </a>
                         </li>
@@ -84,7 +121,7 @@
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a rel="next" href="ews130ci/" class="nav-link">
+                                <a rel="next" href="tutorial_ews0131/01/" class="nav-link">
                                     Next <i class="fa fa-arrow-right"></i>
                                 </a>
                             </li>
@@ -95,64 +132,64 @@
 
         <div class="container">
             <div class="row">
-                    <div class="col-md-3"><div class="navbar-light navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
     <div class="navbar-header">
-        <button type="button" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#toc-collapse" title="Table of Contents">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
             <span class="fa fa-angle-down"></span>
         </button>
     </div>
 
     
-    <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary">
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
         <ul class="nav flex-column">
             
-            <li class="nav-item" data-level="1"><a href="#electricalwiresizes" class="nav-link">ElectricalWireSizes</a>
+            <li class="nav-item" data-bs-level="1"><a href="#electricalwiresizes" class="nav-link">ElectricalWireSizes</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-level="2"><a href="#donativos" class="nav-link">Donativos</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="2"><a href="#curso-instruccional-electricalwiresizes" class="nav-link">Curso instruccional ElectricalWireSizes</a>
+            <li class="nav-item" data-bs-level="2"><a href="#donativos" class="nav-link">Donativos</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-level="2"><a href="#instalacion" class="nav-link">Instalación</a>
+            <li class="nav-item" data-bs-level="2"><a href="#curso-instruccional-electricalwiresizes" class="nav-link">Curso instruccional ElectricalWireSizes</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-level="2"><a href="#modulos" class="nav-link">Módulos</a>
+            <li class="nav-item" data-bs-level="2"><a href="#instalacion" class="nav-link">Instalación</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-level="2"><a href="#base-de-datos-de-conductores" class="nav-link">Base de datos de conductores</a>
+            <li class="nav-item" data-bs-level="2"><a href="#modulos" class="nav-link">Módulos</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-level="2"><a href="#graficar-resultados" class="nav-link">Graficar resultados</a>
+            <li class="nav-item" data-bs-level="2"><a href="#base-de-datos-de-conductores" class="nav-link">Base de datos de conductores</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-level="2"><a href="#corto-circuito-en-conductores" class="nav-link">Corto circuito en conductores</a>
+            <li class="nav-item" data-bs-level="2"><a href="#graficar-resultados" class="nav-link">Graficar resultados</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-level="2"><a href="#desarrollador" class="nav-link">Desarrollador</a>
+            <li class="nav-item" data-bs-level="2"><a href="#corto-circuito-en-conductores" class="nav-link">Corto circuito en conductores</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-level="2"><a href="#control-de-versiones-changelog" class="nav-link">Control de versiones (Changelog)</a>
+            <li class="nav-item" data-bs-level="2"><a href="#desarrollador" class="nav-link">Desarrollador</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-level="2"><a href="#estructura-del-paquete" class="nav-link">Estructura del paquete</a>
+            <li class="nav-item" data-bs-level="2"><a href="#control-de-versiones-changelog" class="nav-link">Control de versiones (Changelog)</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-level="2"><a href="#referencias" class="nav-link">Referencias</a>
+            <li class="nav-item" data-bs-level="2"><a href="#estructura-del-paquete" class="nav-link">Estructura del paquete</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-level="2"><a href="#copyright" class="nav-link">Copyright</a>
+            <li class="nav-item" data-bs-level="2"><a href="#referencias" class="nav-link">Referencias</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#copyright" class="nav-link">Copyright</a>
               <ul class="nav flex-column">
               </ul>
             </li>
@@ -165,7 +202,7 @@
 
 <p><img alt="ElectricalWireSizes" src="https://raw.githubusercontent.com/jacometoss/PyEWS/56e048a0bba953805fd0509fa18912c166007e63/docs/logoElectricalWireSizes.svg" /></p>
 <p><a href="https://badge.fury.io/py/ElectricalWireSizes"><img alt="PyPI version" src="https://badge.fury.io/py/ElectricalWireSizes.svg" /></a> <a href="https://pepy.tech/project/electricalwiresizes"><img alt="Downloads" src="https://static.pepy.tech/personalized-badge/electricalwiresizes?period=total&amp;units=none&amp;left_color=grey&amp;right_color=blue&amp;left_text=Downloads" /></a> <a href="https://pepy.tech/project/electricalwiresizes"><img alt="Downloads" src="https://pepy.tech/badge/electricalwiresizes/month" /></a> <a href="https://pypi.org/project/ElectricalWireSizes/"><img alt="versons of python supported" src="https://img.shields.io/badge/python-3%20%7C%203.5%20%7C%203.6%20%7C%203.7%20%7C%203.8%20%7C%203.9-blue" /></a> <a href="https://codeclimate.com/github/jacometoss/PyEWS/maintainability"><img alt="Maintainability" src="https://api.codeclimate.com/v1/badges/27c48038801ee954796d/maintainability" /> </a> <a href="https://www.codacy.com/gh/jacometoss/PyEWS/dashboard?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=jacometoss/PyEWS&amp;utm_campaign=Badge_Grade"><img alt="Codacy Badge" src="https://app.codacy.com/project/badge/Grade/8d8575adf7e149999e6bc84c657fc94e" /></a></p>
-<h1 id="electricalwiresizes"><strong>ElectricalWireSizes</strong><a class="headerlink" href="#electricalwiresizes" title="Permanent link">&para;</a></h1>
+<h1 id="electricalwiresizes">ElectricalWireSizes<a class="headerlink" href="#electricalwiresizes" title="Permanent link">&para;</a></h1>
 <p><a href="https://electricalwiresizes.org/">ElectricalWiresSizes</a> es un paquete hecho en el lenguaje de programación Python, creado con la finalidad de acortar el tiempo en el dimensionamiento de conductores eléctricos u obtención de secciones de conductores para una instalación eléctrica. Esta idea nace debido a la popularidad del lenguaje de programación Python y en la búsqueda de una aplicación de este lenguaje dentro del área de ingeniería eléctrica, específicamente para baja tensión. </p>
 <p>En la práctica este paquete le será útil cuando trate de dimensionar una cantidad considerable de alimentadores y circuitos derivados, la versión actual cuenta por el momento con <strong>12 módulos</strong>, necesarios para dimensionar conductores en corriente alterna y directa usando los métodos de pérdida de tensión y capacidad de corriente, por otra parte, los resultados pueden ser visualizados mediante una lista o tabla estructurada, esta última depende de una librería conocida como <code>tabulate</code>.</p>
 <p>La relación de las dependencias de este paquete con otros es baja,  <code>tabulate</code> es una dependencia de primer grado, por otra parte,  <code>numpy</code> y <code>matplotlib</code> se encuentran en segundo grado, estos últimos son un paquete y una librería, por tanto,  ambos no se limitan a una versión en especifico para el uso del paquete ElectricalWireSizes. </p>
@@ -210,12 +247,12 @@ https://ko-fi.com/jacometoss
 <tr>
 <td>1</td>
 <td>Módulo de baja tensión (c.a.) para el dimensionamiento de conductores de cobre (clase B, C y D)  tensión máxima de operación de 600V y 2000V.</td>
-<td><a href="https://electricalwiresizes.org">mbtcu()</a></td>
+<td><a href="https://electricalwiresizes.org/courses/ews0131/tema_09.html">mbtcu()</a></td>
 </tr>
 <tr>
 <td>2</td>
 <td>Módulo de baja tensión (c.a.) para el dimensionamiento de conductores de aluminio (clase B, C y  D) tensión máxima de operación de 600V y 2000V.</td>
-<td><a href="https://electricalwiresizes.org">mbtal()</a></td>
+<td><a href="https://electricalwiresizes.org/courses/ews0131/tema_10.html">mbtal()</a></td>
 </tr>
 <tr>
 <td>3</td>
@@ -225,17 +262,17 @@ https://ko-fi.com/jacometoss
 <tr>
 <td>4</td>
 <td>Módulo de impedancia en conductores de cobre comerciales.</td>
-<td><a href="https://electricalwiresizes.org">zpucu()</a></td>
+<td><a href="https://electricalwiresizes.org/courses/ews0131/tema_08.html">zpucu()</a></td>
 </tr>
 <tr>
 <td>5</td>
 <td>Módulo de impedancia en conductores de aluminio comerciales.</td>
-<td><a href="https://electricalwiresizes.org">zpual()</a></td>
+<td><a href="https://electricalwiresizes.org/courses/ews0131/tema_08.html">zpual()</a></td>
 </tr>
 <tr>
 <td>6</td>
 <td>Módulo para el dimensionamiento de múltiples conductores de material cobre y aluminio en corriente alterna.</td>
-<td><a href="https://electricalwiresizes.org">dbcircuit()</a></td>
+<td><a href="https://electricalwiresizes.org/courses/ews0131/tema_11.html">dbcircuit()</a></td>
 </tr>
 <tr>
 <td>7</td>
@@ -368,16 +405,16 @@ B[ElectricalWireSizes 0.1.31]--&gt;db[(Database)]
 
         <footer class="col-md-12">
             <hr>
-                <p>©2024 en adelante, <a href="https://electricalwiresizes.org/">ElectricalWireSizes</a></p>
-            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+                <p>© 2026 en adelante, <a href="https://electricalwiresizes.org/">ElectricalWireSizes</a></p>
+            Desarrollador por Marco Polo Jácome Toss
         </footer>
-        <script src="js/jquery-3.6.0.min.js"></script>
-        <script src="js/bootstrap.min.js"></script>
+        <script src="js/bootstrap.bundle.min.js"></script>
         <script>
             var base_url = ".",
                 shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
         </script>
         <script src="js/base.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
         <script src="search/main.js"></script>
 
         <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
@@ -385,7 +422,7 @@ B[ElectricalWireSizes 0.1.31]--&gt;db[(Database)]
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="searchModalLabel">Search</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
                 <p>From here you can search these documents. Enter your search terms below.</p>
@@ -405,7 +442,7 @@ B[ElectricalWireSizes 0.1.31]--&gt;db[(Database)]
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
               <table class="table">
@@ -445,6 +482,6 @@ B[ElectricalWireSizes 0.1.31]--&gt;db[(Database)]
 </html>
 
 <!--
-MkDocs version : 1.5.3
-Build Date UTC : 2024-03-18 22:22:47.666132+00:00
+MkDocs version : 1.6.1
+Build Date UTC : 2026-12-25 20:17:59.681150+00:00
 -->

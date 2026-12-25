@@ -1,7 +1,7 @@
 html {
-    /* The nav header is 3.5rem high, plus 20px for the margin-top of the
+    /* The nav header is 2rem + 27px high, plus 20px for the margin-top of the
        main container. */
-    scroll-padding-top: calc(3.5rem + 20px);
+    scroll-padding-top: calc(2rem + 27px + 20px);
 }
 
 body > .container {
@@ -22,8 +22,8 @@ body > .container {
 }
 
 pre, code {
-    background: #e9ecef;
-    color: #333;
+    background: #eee;
+    color: #68615e;
     border: 1px solid rgba(0,0,0,0.125);
     border-radius: 0.25rem;
 }
@@ -44,11 +44,11 @@ pre code {
 }
 
 a code {
-    color: #dd4814;
+    color: #eb6864;
 }
 
 a:hover code {
-    color: #97310e;
+    color: #e22620;
 }
 
 kbd {
@@ -66,27 +66,30 @@ footer {
     margin-bottom: 10px;
     text-align: center;
     font-weight: 200;
+    line-height: 1.1;
 }
 
 .modal-dialog {
-    margin-top: 60px;
+    margin-top: 70px;
 }
 
 /* Style the admonitions. */
 
 .admonition {
     margin-bottom: 1rem;
-    border: 1px solid rgba(0,0,0,0.125);
+    border: 1px solid rgba(0, 0, 0, 0.125);
     border-radius: 0.25rem;
 }
 
 .admonition > .admonition-title {
     margin: 0;
     padding: 0.75rem 1rem;
-    background: rgba(0,0,0,0.03);
-    border-bottom: 1px solid rgba(0,0,0,0.125);
+    background: rgba(0, 0, 0, 0.03);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.125);
     border-radius: calc(0.25rem - 1px) calc(0.25rem - 1px) 0 0;
-    font-size: 1rem;
+    font-family: "News Cycle", "Arial Narrow Bold", sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
 }
 
 .admonition > * {
@@ -106,30 +109,30 @@ footer {
 /* Style each kind of admonition. */
 
 .admonition.note, .admonition.note > .admonition-title {
-    border-color: #bee5eb;
+    border-color: #336699;
 }
 
 .admonition.note > .admonition-title {
-    background: #d1ecf1;
-    color: #0c5460;
+    color: #fff;
+    background-color: #336699;
 }
 
 .admonition.warning, .admonition.warning > .admonition-title {
-    border-color: #fbebc9;
+    border-color: #f5e625;
 }
 
 .admonition.warning > .admonition-title {
-    background: #fcf1d8;
-    color: #7c5f20;
+    color: #fff;
+    background-color: #f5e625;
 }
 
 .admonition.danger, .admonition.danger > .admonition-title {
-    border-color: #f6c7c4;
+    border-color: #f57a00;
 }
 
 .admonition.danger > .admonition-title {
-    background: #f9d7d5;
-    color: #741d17;
+    color: #fff;
+    background-color: #f57a00;
 }
 
 /*
@@ -142,9 +145,9 @@ footer {
 .bs-sidebar.affix {
     position: -webkit-sticky;
     position: sticky;
-    /* The nav header is 3.5rem high, plus 20px for the margin-top of the
+    /* The nav header is 2rem + 27px high, plus 20px for the margin-top of the
        main container. */
-    top: calc(3.5rem + 20px);
+    top: calc(2rem + 27px + 20px);
 }
 
 .bs-sidebar.card {
@@ -152,7 +155,7 @@ footer {
 }
 
 .bs-sidebar > .card {
-    background-color: #e9ecef !important;
+    background-color: #eee !important;
 }
 
 /* Toggle (vertically flip) sidebar collapse icon */
@@ -223,12 +226,12 @@ h1:hover .headerlink, h2:hover .headerlink, h3:hover .headerlink, h4:hover .head
 @media (max-width: 991.98px) {
     .navbar-collapse.show {
         overflow-y: auto;
-        max-height: calc(100vh - 3.5rem);
+        max-height: calc(100vh - 2rem - 27px);
     }
 }
 
 .dropdown-item.open {
-    color: #16181b;
+    color: #151515;
     background-color: #f8f9fa;
 }
 
@@ -259,7 +262,7 @@ h1:hover .headerlink, h2:hover .headerlink, h3:hover .headerlink, h4:hover .head
 @media (min-width: 992px) {
     .dropdown-menu {
         overflow-y: auto;
-        max-height: calc(100vh - 3.5rem);
+        max-height: calc(100vh - 2rem - 27px);
     }
 
     .dropdown-submenu {

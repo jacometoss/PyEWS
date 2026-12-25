@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Dimensionamiento y protección del cableado eléctrico - ElectricalWireSizes</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/atelier-forest-light.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/scilab.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/lisp.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/php.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/python.min.js"></script>
+        <script>hljs.highlightAll();</script>
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-1DT6VLCNRN"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+
+          gtag('config', "G-1DT6VLCNRN");
+        </script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <a class="navbar-brand" href="..">ElectricalWireSizes</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Inicio</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Libro</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="https://play.google.com/store/books/details/?id=DKZ9EQAAQBAJ" class="dropdown-item">Digital ElectricalWireSizes 0.1.31</a>
+</li>
+                                    
+<li>
+    <a href="https://www.amazon.com.mx/ElectricalWireSizes-0-1-31-Dimensionamiento-Circuitos-Alimentadores/dp/6072964648/" class="dropdown-item">Impreso ElectricalWireSizes 0.1.31</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Tutorial</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../tutorial_ews0131/01/" class="dropdown-item">¿Qué es python?</a>
+</li>
+                                    
+<li>
+    <a href="../tutorial_ews0131/02/" class="dropdown-item">Instalación de Python</a>
+</li>
+                                    
+<li>
+    <a href="../tutorial_ews0131/03/" class="dropdown-item">Alternativas para usar Python 3</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Documentos</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../01/" class="dropdown-item">Dimensionamiento del calibre eléctrico</a>
+</li>
+                                    
+<li>
+    <a href="../02/" class="dropdown-item">GFCI / AFCI</a>
+</li>
+                                    
+<li>
+    <a href="./" class="dropdown-item active" aria-current="page">Dimensionamiento y protección del cableado eléctrico</a>
+</li>
+                                    
+<li>
+    <a href="../04/" class="dropdown-item">Potencia en sistemas eléctricos de corriente alterna</a>
+</li>
+                                    
+<li>
+    <a href="../05/" class="dropdown-item">460-8 Conductores para banco de capacitores</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a href="https://ko-fi.com/jacometoss#" class="nav-link">Donar</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../02/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../04/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="2"><a href="#articulo-230-nom-001-sede-2012" class="nav-link">Artículo 230 NOM-001-SEDE-2012</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<p><img alt="ElectricalWireSizes" src="https://raw.githubusercontent.com/jacometoss/PyEWS/56e048a0bba953805fd0509fa18912c166007e63/docs/logoElectricalWireSizes.svg" /></p>
+<p><a href="https://badge.fury.io/py/ElectricalWireSizes"><img alt="PyPI version" src="https://badge.fury.io/py/ElectricalWireSizes.svg" /></a> <a href="https://pepy.tech/project/electricalwiresizes"><img alt="Downloads" src="https://static.pepy.tech/personalized-badge/electricalwiresizes?period=total&amp;units=none&amp;left_color=grey&amp;right_color=blue&amp;left_text=Downloads" /></a> <a href="https://pepy.tech/project/electricalwiresizes"><img alt="Downloads" src="https://pepy.tech/badge/electricalwiresizes/month" /></a> <a href="https://pypi.org/project/ElectricalWireSizes/"><img alt="versons of python supported" src="https://img.shields.io/badge/python-3%20%7C%203.5%20%7C%203.6%20%7C%203.7%20%7C%203.8%20%7C%203.9-blue" /></a> <a href="https://codeclimate.com/github/jacometoss/PyEWS/maintainability"><img alt="Maintainability" src="https://api.codeclimate.com/v1/badges/27c48038801ee954796d/maintainability" /></a> <a href="https://www.codacy.com/gh/jacometoss/PyEWS/dashboard?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=jacometoss/PyEWS&amp;utm_campaign=Badge_Grade"><img alt="Codacy Badge" src="https://app.codacy.com/project/badge/Grade/8d8575adf7e149999e6bc84c657fc94e" /></a></p>
+<h2 id="articulo-230-nom-001-sede-2012">Artículo 230 NOM-001-SEDE-2012<a class="headerlink" href="#articulo-230-nom-001-sede-2012" title="Permanent link">&para;</a></h2>
+<p>Contenido: </p>
+<div class="toc">
+<ul>
+<li><a href="#articulo-230-nom-001-sede-2012">Artículo 230 NOM-001-SEDE-2012</a><ul>
+<li><a href="#1-cuales-son-los-requisitos-minimos-para-los-conductores-de-acometida-aerea">1.- ¿Cuáles son los requisitos mínimos para los conductores de acometida aérea?</a></li>
+<li><a href="#2-cual-es-el-despeje-minimo-para-acometidas-aereas-sobre-edificios">2.- ¿Cuál es el despeje mínimo para acometidas aéreas sobre edificios?**</a></li>
+<li><a href="#3-cual-es-la-altura-minima-del-punto-de-fijacion-de-las-acometidas-aereas">3.- ¿Cuál es la altura mínima del punto de fijación de las acometidas aéreas?</a></li>
+<li><a href="#4-cual-es-el-despeje-minimo-de-las-acometidas-aereas-sobre-areas-comerciales-estacionamientos-zonas-agricolas-y-otras-areas-con-trafico-de-camiones">4.-¿Cuál es el despeje mínimo de las acometidas aéreas sobre áreas comerciales, estacionamientos, zonas agrícolas y otras áreas con tráfico de camiones?</a></li>
+<li><a href="#5-cual-es-el-despeje-minimo-de-las-acometidas-aereas-sobre-aceras-sidewalks">5.- ¿Cuál es el despeje mínimo de las acometidas aéreas sobre aceras (sidewalks)?</a></li>
+<li><a href="#6-cual-es-el-despeje-minimo-de-las-acometidas-aereas-sobre-entradas-de-vehiculos-callejones-y-vias-publicas">6.- ¿Cuál es el despeje mínimo de las acometidas aéreas sobre entradas de vehículos, callejones y vías públicas?</a></li>
+<li><a href="#7-cual-es-el-despeje-minimo-de-las-acometidas-aereas-sobre-entradas-de-vehiculos-residenciales">7.- ¿Cuál es el despeje mínimo de las acometidas aéreas sobre entradas de vehículos residenciales?</a></li>
+<li><a href="#8-se-puede-enterrar-un-conductor-neutro-desnudo-en-el-suelo-en-una-acometida-subterranea">8.- ¿Se puede enterrar un conductor neutro desnudo en el suelo en una acometida subterránea?</a></li>
+<li><a href="#9-cuando-los-conductores-de-una-acometida-subterranea-suben-por-un-poste-a-que-altura-minima-deben-tener-proteccion-mecanica">9.- Cuando los conductores de una acometida subterránea suben por un poste, ¿a qué altura mínima deben tener protección mecánica?</a></li>
+<li><a href="#10-se-requiere-sellado-donde-los-ductos-o-conduits-subterraneos-ingresan-a-los-edificios">10.- ¿Se requiere sellado donde los ductos o conduits subterráneos ingresan a los edificios?</a></li>
+<li><a href="#11-cual-es-el-tamano-minimo-permitido-para-los-conductores-de-entrada-de-servicio">11.-¿Cuál es el tamaño mínimo permitido para los conductores de entrada de servicio?</a></li>
+<li><a href="#12-cual-es-el-tamano-minimo-del-servicio-electrico-para-una-vivienda-unifamiliar-con-una-carga-inicial-de-10-kva-o-mas">12.- ¿Cuál es el tamaño mínimo del servicio eléctrico para una vivienda unifamiliar con una carga inicial de 10 kVA o más?</a></li>
+<li><a href="#13-una-vivienda-tiene-mas-de-seis-circuitos-derivados-de-2-hilos-cual-es-el-tamano-minimo-requerido-para-el-servicio-electrico-de-esta-vivienda">13.- Una vivienda tiene más de seis circuitos derivados de 2 hilos. ¿Cuál es el tamaño mínimo requerido para el servicio eléctrico de esta vivienda?</a></li>
+<li><a href="#14-se-permiten-empalmes-en-los-conductores-de-acometida">14.- ¿Se permiten empalmes en los conductores de acometida?</a></li>
+<li><a href="#15-se-permite-instalar-conductores-que-no-sean-de-acometida-en-los-mismos-ductos-o-canalizaciones">15.- ¿Se permite instalar conductores que no sean de acometida en los mismos ductos o canalizaciones?</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<h4 id="1-cuales-son-los-requisitos-minimos-para-los-conductores-de-acometida-aerea">1.- ¿Cuáles son los requisitos mínimos para los conductores de acometida aérea?<a class="headerlink" href="#1-cuales-son-los-requisitos-minimos-para-los-conductores-de-acometida-aerea" title="Permanent link">&para;</a></h4>
+<p>Respuesta: Deben tener un tamaño suficiente para soportar la carga que se les exige, pero <strong>no deben ser menores que el calibre # 8 AWG en cobre</strong> o <strong># 6 AWG en aluminio</strong>, <strong>excepto en condiciones de carga limitada</strong>, donde <strong>pueden ser de hasta calibre # 12 en cobre templado</strong> (ver NOM-001-SEDE-2012, Sección 230-23).</p>
+<hr />
+<blockquote>
+<p>B. Conductores de acometida aérea</p>
+<p>230-23. Tamaño y ampacidad del conductor
+a) Generalidades. Los conductores deben tener suficiente ampacidad para conducir la corriente de la carga alimentada de acuerdo con las especificaciones aprobadas del suministrador y deben tener suficiente resistencia mecánica.</p>
+<p>b) Tamaño mínimo del conductor. Los conductores deben tener un tamaño no menor que 8.37 mm² (8 AWG) si son de cobre o 13.3 mm² (6 AWG) si son de aluminio.</p>
+<p>Excepción: En instalaciones que tengan únicamente cargas limitadas de un solo circuito derivado, como un pequeño calentador de agua de varias fases con regulación de potencia y similares, los conductores no deben ser menores a 3.31 mm² (12 AWG) de cobre.</p>
+<p>c) Conductores puestos a tierra. Un conductor puesto a tierra debe tener un tamaño del conductor no menor que el requerido por 250-24(c).</p>
+</blockquote>
+<hr />
+<h4 id="2-cual-es-el-despeje-minimo-para-acometidas-aereas-sobre-edificios">2.- ¿Cuál es el despeje mínimo para acometidas aéreas sobre edificios?**<a class="headerlink" href="#2-cual-es-el-despeje-minimo-para-acometidas-aereas-sobre-edificios" title="Permanent link">&para;</a></h4>
+<p>Respuesta: Deben tener un <strong>despeje mínimo de 2.5 metros (8 pies)</strong> (ver NOM-001-SEDE-2012, Sección 230-24 apartado (a). Sin embargo, si el <strong>voltaje no excede los 300 voltios entre conductores</strong> y el <strong>techo tiene una pendiente de al menos 1/3</strong>, el despeje puede ser como mínimo de 90 centímetros (<strong>3 pies</strong>) (ver NOM-001-SEDE-2012, Sección 230-24 (a), Excepción 2).</p>
+<hr />
+<blockquote>
+<p><strong>230-24. Libramientos.</strong> Los conductores de acometida aérea no deben ser fácilmente accesibles y, en las acometidas de tensiones menores a 600 volts, deben cumplir con (a) hasta (e) siguientes:</p>
+<p><strong>a) Sobre los techos de los inmuebles</strong>. Los conductores deben tener una separación vertical no menor que 2.50 metros por encima de la superficie de los techos. El libramiento vertical sobre el nivel del techo se debe mantener a una separación no menor que 90 centímetros del borde del techo en todas las direcciones excepto los siguientes.</p>
+<p>Excepción 1: El área por encima de la superficie de un techo por la que pueda haber tráfico de peatones o de vehículos, debe tener una separación vertical desde la superficie del techo según las separaciones establecidas en 230-24(b).</p>
+<p><strong>Excepción 2</strong>: Cuando la tensión entre conductores no supere 300 volts y el techo tenga una pendiente de ⅓ o mayor se permitirá una reducción del libramiento a 90 centímetros.
+Excepción 3: Cuando la tensión entre conductores no supere 300 volts, la separación del techo puede reducirse hasta en 50 centímetros, si:</p>
+<p>(1) los conductores de acometida pasan sobre el alero del techo en una longitud no mayor que 1.20 metros y la parte menor de acometida a 1.80 metros, y (2) terminan en una canalización de entrada o en un soporte aprobado. NOTA: Para los soportes en postes, véase 230-28.</p>
+<p>Excepción 4: Los requisitos de mantener una separación vertical de 90 centímetros de la orilla del techo, no deben aplicarse al remate del conductor donde la acometida aérea esté sujeta a la pared de un inmueble.</p>
+<p>Excepción 5: Donde la tensión entre conductores no exceda 300 volts y el área del techo esté resguardada o aislada se permite una reducción al libramiento hasta de 90 centímetros.</p>
+</blockquote>
+<hr />
+<h4 id="3-cual-es-la-altura-minima-del-punto-de-fijacion-de-las-acometidas-aereas">3.- ¿Cuál es la altura mínima del punto de fijación de las acometidas aéreas?<a class="headerlink" href="#3-cual-es-la-altura-minima-del-punto-de-fijacion-de-las-acometidas-aereas" title="Permanent link">&para;</a></h4>
+<p>Respuesta: 3 metros (<strong>10 pies</strong>), siempre que se cumpla con el despeje requerido según el <strong>NOM-001-SEDE, Sección 230-24 (b)</strong> (ver también <strong>NOM-001-SEDE-2012, Sección 230-26</strong>).</p>
+<hr />
+<blockquote>
+<p><strong>230-24. Libramientos.</strong> Los conductores de acometida aérea no deben ser fácilmente accesibles y, en las acometidas de tensiones menores a 600 volts, deben cumplir con (a) hasta (e) siguientes:</p>
+<p><strong>b) Libramiento vertical para conductores de acometida aérea</strong>. Los conductores de acometida aérea de
+hasta 600 volts, deben cumplir la siguiente distancia mínima desde el nivel de piso terminado:
+<strong>(1) 3.00 metros a la entrada de la acometida a los inmuebles y además en el punto más bajo de la curva de goteo del cable aéreo a la entrada eléctrica del inmueble y las áreas sobre el piso terminado, aceras o cualquier plataforma accesible sólo para peatones, medidos desde el nivel final o superficie accesible desde los que se puedan alcanzar, cuando los conductores de alimentación estén limitados a 150 volts a tierra.</strong>
+(2) 3.70 metros sobre inmuebles residenciales y sus accesos y sobre las zonas comerciales no sujetas a tráfico de camiones, cuando la tensión esté limitada a 300 volts a tierra.
+(3) 4.50 metros en las zonas de 3.70 metros, cuando la tensión sea superior a 300 volts a tierra.
+(4) 5.50 metros sobre la vía pública, calles o avenidas, zonas de estacionamiento con tráfico de vehículos de carga, vialidad en zonas no residenciales y otras áreas atravesadas por vehículos, tales como sembradíos, bosques, huertos o pastizales.</p>
+<p><strong>230-26. Punto de sujeción</strong>. El punto de sujeción de los conductores de acometida aérea a un inmueble u
+otra estructura debe estar a la separación mínima especificada en 230-9 y 230-24. En ningún caso, este punto
+de sujeción debe estar a menos de 3.00 metros del nivel del piso terminado.</p>
+</blockquote>
+<hr />
+<h4 id="4-cual-es-el-despeje-minimo-de-las-acometidas-aereas-sobre-areas-comerciales-estacionamientos-zonas-agricolas-y-otras-areas-con-trafico-de-camiones">4.-¿Cuál es el despeje mínimo de las acometidas aéreas sobre áreas comerciales,    estacionamientos, zonas agrícolas y otras áreas con tráfico de camiones?<a class="headerlink" href="#4-cual-es-el-despeje-minimo-de-las-acometidas-aereas-sobre-areas-comerciales-estacionamientos-zonas-agricolas-y-otras-areas-con-trafico-de-camiones" title="Permanent link">&para;</a></h4>
+<p>Respuesta: 5.50 metros (<strong>18 pies</strong>) (ver <strong>NOM-001-SEDE-2012, Sección 230-24(b)</strong>).</p>
+<blockquote>
+<p><em><strong>230-24. Libramientos.</strong> Los conductores de acometida aérea no deben ser fácilmente accesibles y, en las acometidas de tensiones menores a 600 volts, deben cumplir con (a) hasta (e) siguientes:</em></p>
+<p><strong>b) Libramiento vertical para conductores de acometida aérea</strong>. Los conductores de acometida aérea de
+hasta 600 volts, deben cumplir la siguiente distancia mínima desde el nivel de piso terminado:</p>
+<p>(1) 3.00 metros a la entrada de la acometida a los inmuebles y además en el punto más bajo de la curva de goteo del cable aéreo a la entrada eléctrica del inmueble y las áreas sobre el piso terminado, aceras o cualquier plataforma accesible sólo para peatones, medidos desde el nivel final o superficie accesible desde los que se puedan alcanzar, cuando los conductores de alimentación estén limitados a 150 volts a tierra.</p>
+<p>(2) 3.70 metros sobre inmuebles residenciales y sus accesos y sobre las zonas comerciales no sujetas a tráfico de camiones, cuando la tensión esté limitada a 300 volts a tierra.</p>
+<p>(3) 4.50 metros en las zonas de 3.70 metros, cuando la tensión sea superior a 300 volts a tierra.</p>
+<p><strong>(4) 5.50 metros sobre la vía pública, calles o avenidas, zonas de estacionamiento con tráfico de vehículos de carga, vialidad en zonas no residenciales y otras áreas atravesadas por vehículos, tales como sembradíos, bosques, huertos o pastizales.</strong></p>
+</blockquote>
+<h4 id="5-cual-es-el-despeje-minimo-de-las-acometidas-aereas-sobre-aceras-sidewalks">5.- ¿Cuál es el despeje mínimo de las acometidas aéreas sobre aceras (sidewalks)?<a class="headerlink" href="#5-cual-es-el-despeje-minimo-de-las-acometidas-aereas-sobre-aceras-sidewalks" title="Permanent link">&para;</a></h4>
+<p>Respuesta: 3 metros (<strong>12 pies</strong>) (ver <strong>NOM-001-SEDE-2012, Sección 230-24(B)</strong>).</p>
+<blockquote>
+<p><strong>230-24. Libramientos.</strong> Los conductores de acometida aérea no deben ser fácilmente accesibles y, en las acometidas de tensiones menores a 600 volts, deben cumplir con (a) hasta (e) siguientes:</p>
+<p><strong>b) Libramiento vertical para conductores de acometida aérea</strong>. Los conductores de acometida aérea de
+hasta 600 volts, deben cumplir la siguiente distancia mínima desde el nivel de piso terminado:</p>
+<p>(1) 3.00 metros a la entrada de la acometida a los inmuebles y además en el punto más bajo de la curva de goteo del cable aéreo a la entrada eléctrica del inmueble y las áreas sobre el piso terminado, aceras o cualquier plataforma accesible sólo para peatones, medidos desde el nivel final o superficie accesible desde los que se puedan alcanzar, cuando los conductores de alimentación estén limitados a 150 volts a tierra.</p>
+<p><strong>(2) 3.70 metros sobre inmuebles residenciales y sus accesos y sobre las zonas comerciales no sujetas a tráfico de camiones, cuando la tensión esté limitada a 300 volts a tierra.</strong></p>
+<p>(3) 4.50 metros en las zonas de 3.70 metros, cuando la tensión sea superior a 300 volts a tierra.</p>
+<p>(4) 5.50 metros sobre la vía pública, calles o avenidas, zonas de estacionamiento con tráfico de vehículos de carga, vialidad en zonas no residenciales y otras áreas atravesadas por vehículos, tales como sembradíos, bosques, huertos o pastizales.</p>
+</blockquote>
+<h4 id="6-cual-es-el-despeje-minimo-de-las-acometidas-aereas-sobre-entradas-de-vehiculos-callejones-y-vias-publicas">6.- ¿Cuál es el despeje mínimo de las acometidas aéreas sobre entradas de vehículos, callejones y vías públicas?<a class="headerlink" href="#6-cual-es-el-despeje-minimo-de-las-acometidas-aereas-sobre-entradas-de-vehiculos-callejones-y-vias-publicas" title="Permanent link">&para;</a></h4>
+<p>Respuesta: 5.50 metros  o <strong>18 pies</strong> (ver <strong>NOM-001-SEDE-2012, Sección 230-24 (b)</strong>).</p>
+<p><strong>230-24. Libramientos.</strong> Los conductores de acometida aérea no deben ser fácilmente accesibles y, en las acometidas de tensiones menores a 600 volts, deben cumplir con (a) hasta (e) siguientes:</p>
+<blockquote>
+<p><strong>b) Libramiento vertical para conductores de acometida aérea</strong>. Los conductores de acometida aérea de
+hasta 600 volts, deben cumplir la siguiente distancia mínima desde el nivel de piso terminado:</p>
+<p>(1) 3.00 metros a la entrada de la acometida a los inmuebles y además en el punto más bajo de la curva de goteo del cable aéreo a la entrada eléctrica del inmueble y las áreas sobre el piso terminado, aceras o cualquier plataforma accesible sólo para peatones, medidos desde el nivel final o superficie accesible desde los que se puedan alcanzar, cuando los conductores de alimentación estén limitados a 150 volts a tierra.</p>
+<p>(2) 3.70 metros sobre inmuebles residenciales y sus accesos y sobre las zonas comerciales no sujetas a tráfico de camiones, cuando la tensión esté limitada a 300 volts a tierra.</p>
+<p>(3) 4.50 metros en las zonas de 3.70 metros, cuando la tensión sea superior a 300 volts a tierra.</p>
+<p><strong>(4) 5.50 metros sobre la vía pública, calles o avenidas, zonas de estacionamiento con tráfico de vehículos de carga, vialidad en zonas no residenciales y otras áreas atravesadas por vehículos, tales como sembradíos, bosques, huertos o pastizales.</strong></p>
+</blockquote>
+<h4 id="7-cual-es-el-despeje-minimo-de-las-acometidas-aereas-sobre-entradas-de-vehiculos-residenciales">7.- ¿Cuál es el despeje mínimo de las acometidas aéreas sobre entradas de vehículos residenciales?<a class="headerlink" href="#7-cual-es-el-despeje-minimo-de-las-acometidas-aereas-sobre-entradas-de-vehiculos-residenciales" title="Permanent link">&para;</a></h4>
+<p>Respuesta: 3.7 metros o <strong>12 pies</strong> (ver <strong>NOM-001-SEDE-2012, Sección 230-24 (b)</strong>).</p>
+<blockquote>
+<p><strong>b) Libramiento vertical para conductores de acometida aérea</strong>. Los conductores de acometida aérea de
+hasta 600 volts, deben cumplir la siguiente distancia mínima desde el nivel de piso terminado:</p>
+<p>(1) 3.00 metros a la entrada de la acometida a los inmuebles y además en el punto más bajo de la curva de goteo del cable aéreo a la entrada eléctrica del inmueble y las áreas sobre el piso terminado, aceras o cualquier plataforma accesible sólo para peatones, medidos desde el nivel final o superficie accesible desde los que se puedan alcanzar, cuando los conductores de alimentación estén limitados a 150 volts a tierra.</p>
+<p><strong>(2) 3.70 metros sobre inmuebles residenciales y sus accesos y sobre las zonas comerciales no sujetas a tráfico de camiones, cuando la tensión esté limitada a 300 volts a tierra.</strong></p>
+<p>(3) 4.50 metros en las zonas de 3.70 metros, cuando la tensión sea superior a 300 volts a tierra.</p>
+<p>(4) 5.50 metros sobre la vía pública, calles o avenidas, zonas de estacionamiento con tráfico de vehículos de carga, vialidad en zonas no residenciales y otras áreas atravesadas por vehículos, tales como sembradíos, bosques, huertos o pastizales.</p>
+</blockquote>
+<h4 id="8-se-puede-enterrar-un-conductor-neutro-desnudo-en-el-suelo-en-una-acometida-subterranea">8.- ¿Se puede enterrar un conductor neutro desnudo en el suelo en una acometida subterránea?<a class="headerlink" href="#8-se-puede-enterrar-un-conductor-neutro-desnudo-en-el-suelo-en-una-acometida-subterranea" title="Permanent link">&para;</a></h4>
+<p><strong>No</strong>; debe estar <strong>aislado</strong> (ver <strong>NOM-001-SEDE-2012, Sección 230-30</strong>).
+ <strong>Excepción:</strong> se permite el uso de conductor de puesta a tierra de <strong>cobre desnudo</strong> para <strong>enterramiento directo</strong>, siempre que <strong>sea adecuado para las condiciones del suelo</strong> o esté instalado dentro de una canalización.</p>
+<p><strong>C. Conductores de acometida subterránea</strong></p>
+<p><strong>230-30. Aislamiento</strong>. Los conductores de acometida subterránea deben tener aislamiento para la tensión
+aplicada.</p>
+<p><strong>Excepción</strong>: Se permite que el conductor puesto a tierra no tenga aislamiento, en los casos siguientes:</p>
+<p>(1) Un conductor de cobre desnudo en una canalización.</p>
+<p>(2) Un conductor de cobre desnudo directamente enterrado, si se estima que el cobre es adecuado para las condiciones del suelo.</p>
+<p>(3) Un conductor de cobre desnudo directamente enterrado, sin tener en cuenta las condiciones del suelo, si forma parte de un cable especificado para uso subterráneo.</p>
+<p>(4) Un conductor de aluminio o de cobre revestido de aluminio sin aislamiento o cubierta individual, si forma parte de un cable especificado para uso subterráneo directamente enterrado o dentro de una
+canalización.</p>
+<h4 id="9-cuando-los-conductores-de-una-acometida-subterranea-suben-por-un-poste-a-que-altura-minima-deben-tener-proteccion-mecanica">9.- Cuando los conductores de una acometida subterránea suben por un poste, ¿a qué altura mínima deben tener protección mecánica?<a class="headerlink" href="#9-cuando-los-conductores-de-una-acometida-subterranea-suben-por-un-poste-a-que-altura-minima-deben-tener-proteccion-mecanica" title="Permanent link">&para;</a></h4>
+<p>Respuesta: 2.50metros o <strong>8 pies</strong> (ver <strong>NOM-001-SEDE-2012, Sección 300-5(d)(1)</strong>).</p>
+<p><strong>Sección 300-5</strong></p>
+<p><strong>d) Protección contra daños</strong>. Los conductores y cables enterrados directamente se deben proteger contra
+daño según se indica en (1) hasta (4) siguientes.</p>
+<p>1) Que salen desde el nivel del terreno. Los conductores y cables enterrados directamente que salen
+desde el nivel del terreno y que se especifican en las columnas 1 y 4 de la <strong>Tabla 300-5</strong>, se deben proteger con
+envolventes o canalizaciones que se extiendan desde la profundidad mínima requerida en el inciso (a), hasta
+un punto situado a una distancia mínima de <strong>2.50 metros sobre el acabado del terreno</strong>. No se exigirá en ningún
+caso que la protección requerida exceda los 45 centímetros por debajo del acabado del terreno.</p>
+<h4 id="10-se-requiere-sellado-donde-los-ductos-o-conduits-subterraneos-ingresan-a-los-edificios">10.- ¿Se requiere sellado donde los ductos o conduits subterráneos ingresan a los edificios?<a class="headerlink" href="#10-se-requiere-sellado-donde-los-ductos-o-conduits-subterraneos-ingresan-a-los-edificios" title="Permanent link">&para;</a></h4>
+<p><strong>Sí</strong>, para evitar la <strong>entrada de gases o humedad</strong> al edificio. Los <strong>conduits o ductos de reserva o no utilizados también deben sellarse</strong> (ver <strong>NOM-001-SEDE-2012, Sección 230-8</strong>).</p>
+<blockquote>
+<p><strong>230-8. Aplicado de selladores en las canalizaciones</strong>. Cuando una canalización de acometida entra desde un sistema de distribución subterránea, se deben utilizar selladores de acuerdo con 300-5(g). También se deben aplicar selladores a las canalizaciones de reserva o no utilizadas. Los selladores deben estar identificados para utilizarse con el aislamiento, blindaje u otros componentes.</p>
+</blockquote>
+<h4 id="11-cual-es-el-tamano-minimo-permitido-para-los-conductores-de-entrada-de-servicio">11.-¿Cuál es el tamaño mínimo permitido para los conductores de entrada de servicio?<a class="headerlink" href="#11-cual-es-el-tamano-minimo-permitido-para-los-conductores-de-entrada-de-servicio" title="Permanent link">&para;</a></h4>
+<p>El tamaño mínimo del conductor debe ser tal que su ampacidad sea igual a la suma de las cargas no continuas más el 125 % de las cargas continuas. No obstante, si los conductores terminan en un dispositivo de protección contra sobrecorriente y un equipo listado que puede operar al 100 % de su capacidad nominal, no es necesario aplicar el 125 %  (ver <strong>NOM-001-SEDE-2012, Sección 230-42 a</strong>).</p>
+<blockquote>
+<p><strong>230-42. Tamaño y ampacidad del conductor</strong></p>
+<p>a) Generalidades. La ampacidad de los conductores de acometida antes de aplicar cualquier factor de ajuste o de corrección, no debe ser menor a lo que se indica en (1) ó (2) siguientes. Las cargas se deben determinar de acuerdo con las Partes C, D o E del Artículo 220, según corresponda. La ampacidad se determinará de acuerdo a 310-15. La corriente máxima permisible de los electroductos (busway) debe ser el valor para el cual fueron aprobados:</p>
+<p>(1) La suma de las cargas no continuas más 125 por ciento de las cargas continuas.</p>
+<p>Excepción: Se permitirá conductores puestos a tierra no conectados a un dispositivo de protección contra sobrecorriente de un tamaño calculado al 100 por ciento de la carga continua y no continua.</p>
+<p>(2) La suma de las cargas no continuas y las cargas continuas si los conductores de acometida llegan a un dispositivo contra sobrecorriente, cuando tanto dispositivo de protección contra sobrecorriente como su ensamble estén aprobados para operar al 100 por ciento de su valor.</p>
+</blockquote>
+<h4 id="12-cual-es-el-tamano-minimo-del-servicio-electrico-para-una-vivienda-unifamiliar-con-una-carga-inicial-de-10-kva-o-mas">12.- ¿Cuál es el tamaño mínimo del servicio eléctrico para una vivienda unifamiliar con una carga inicial de 10 kVA o más?<a class="headerlink" href="#12-cual-es-el-tamano-minimo-del-servicio-electrico-para-una-vivienda-unifamiliar-con-una-carga-inicial-de-10-kva-o-mas" title="Permanent link">&para;</a></h4>
+<p>El servicio debe tener un tamaño mínimo de <strong>60 amperios</strong> para un sistema de <strong>3 hilos</strong> (ver NOM-001-SEDE-2012, Sección 230-79 c)).</p>
+<blockquote>
+<p><strong>Sección 230-79. Capacidad del equipo de desconexión</strong> </p>
+<p><strong>c) Viviendas unifamiliares</strong>. En viviendas unifamiliares, el medio de desconexión de los conductores de recepción del suministro debe tener una capacidad según la carga conectada.</p>
+<p>En viviendas populares de hasta 60 m² no debe ser menor que <strong>30 amperes</strong>.</p>
+<p>d) Todos los demás casos. En todas las demás instalaciones, el medio de desconexión de los
+conductores de recepción del suministro debe tener una capacidad no menor que 60 amperes.</p>
+</blockquote>
+<h4 id="13-una-vivienda-tiene-mas-de-seis-circuitos-derivados-de-2-hilos-cual-es-el-tamano-minimo-requerido-para-el-servicio-electrico-de-esta-vivienda">13.- Una vivienda tiene más de seis circuitos derivados de 2 hilos. ¿Cuál es el tamaño mínimo requerido para el servicio eléctrico de esta vivienda?<a class="headerlink" href="#13-una-vivienda-tiene-mas-de-seis-circuitos-derivados-de-2-hilos-cual-es-el-tamano-minimo-requerido-para-el-servicio-electrico-de-esta-vivienda" title="Permanent link">&para;</a></h4>
+<p>Los conductores de entrada de servicio deben tener una ampacidad no menor a <strong>60 amperios</strong> para un sistema de <strong>3 hilos</strong> (ver NOM-001-SEDE, Sección 230-79 c).</p>
+<h4 id="14-se-permiten-empalmes-en-los-conductores-de-acometida"><strong>14.- ¿Se permiten empalmes en los conductores de acometida?</strong><a class="headerlink" href="#14-se-permiten-empalmes-en-los-conductores-de-acometida" title="Permanent link">&para;</a></h4>
+<p><strong>Sí, se permiten</strong>. Los empalmes pueden realizarse con <strong>conexiones sujetadas con abrazaderas o pernos</strong>. Si los empalmes están enterrados, deben hacerse con un <strong>kit de empalme subterráneo listado</strong> (ver NOM-001-SEDE-2012, Secciones 230-46, 110-4, 300-5(e), 300-13 y 300-15).</p>
+<h4 id="15-se-permite-instalar-conductores-que-no-sean-de-acometida-en-los-mismos-ductos-o-canalizaciones">15.- ¿Se permite instalar conductores que no sean de acometida en los mismos ductos o canalizaciones?<a class="headerlink" href="#15-se-permite-instalar-conductores-que-no-sean-de-acometida-en-los-mismos-ductos-o-canalizaciones" title="Permanent link">&para;</a></h4>
+<p><strong>No</strong>, excepto los <strong>conductores de puesta a tierra</strong> y los <strong>conductores de control para gestión de carga</strong> (ver NOM-001-SEDE-2012, Sección 230-7, con excepciones).</p>
+<blockquote>
+<p><strong>230-7. Otros conductores en canalizaciones o cables</strong>. No se deben instalar otros conductores en la misma canalización de la acometida, ni en el cable de acometida, excepto los siguientes.</p>
+<p>Excepción 1: Conductores de puesta a tierra y puentes de unión.
+Excepción 2: Conductores de equipo de control de carga que tenga protección contra sobrecorriente.</p>
+</blockquote></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+                <p>© 2026 en adelante, <a href="https://electricalwiresizes.org/">ElectricalWireSizes</a></p>
+            Desarrollador por Marco Polo Jácome Toss
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

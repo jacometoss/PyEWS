@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../../img/favicon.ico">
+        <title>Principios básicos de planeación de proyectos educativos - ElectricalWireSizes</title>
+        <link href="../../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../../css/brands.min.css" rel="stylesheet">
+        <link href="../../css/solid.min.css" rel="stylesheet">
+        <link href="../../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/atelier-forest-light.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/scilab.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/lisp.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/php.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/python.min.js"></script>
+        <script>hljs.highlightAll();</script>
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-1DT6VLCNRN"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+
+          gtag('config', "G-1DT6VLCNRN");
+        </script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <a class="navbar-brand" href="../..">ElectricalWireSizes</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../.." class="nav-link">Inicio</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Libro</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="https://play.google.com/store/books/details/?id=DKZ9EQAAQBAJ" class="dropdown-item">Digital ElectricalWireSizes 0.1.31</a>
+</li>
+                                    
+<li>
+    <a href="https://www.amazon.com.mx/ElectricalWireSizes-0-1-31-Dimensionamiento-Circuitos-Alimentadores/dp/6072964648/" class="dropdown-item">Impreso ElectricalWireSizes 0.1.31</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Tutorial</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../01/" class="dropdown-item">¿Qué es python?</a>
+</li>
+                                    
+<li>
+    <a href="../02/" class="dropdown-item">Instalación de Python</a>
+</li>
+                                    
+<li>
+    <a href="../03/" class="dropdown-item">Alternativas para usar Python 3</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Documentos</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../../01/" class="dropdown-item">Dimensionamiento del calibre eléctrico</a>
+</li>
+                                    
+<li>
+    <a href="../../02/" class="dropdown-item">GFCI / AFCI</a>
+</li>
+                                    
+<li>
+    <a href="../../03/" class="dropdown-item">Dimensionamiento y protección del cableado eléctrico</a>
+</li>
+                                    
+<li>
+    <a href="../../04/" class="dropdown-item">Potencia en sistemas eléctricos de corriente alterna</a>
+</li>
+                                    
+<li>
+    <a href="../../05/" class="dropdown-item">460-8 Conductores para banco de capacitores</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a href="https://ko-fi.com/jacometoss#" class="nav-link">Donar</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#principios-basicos-de-planeacion-de-proyectos-educativos" class="nav-link">Principios básicos de planeación de proyectos educativos</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#planificacion-de-un-proyecto" class="nav-link">Planificación de un proyecto</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#etapas-de-un-proyecto" class="nav-link">Etapas de un proyecto</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#objetivos" class="nav-link">Objetivos</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#cronograma" class="nav-link">Cronograma</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+            
+            <li class="nav-item" data-bs-level="1"><a href="#diseno-instruccional" class="nav-link">Diseño instruccional</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            
+            <li class="nav-item" data-bs-level="1"><a href="#teorias-del-aprendizaje-para-la-formacion-en-linea" class="nav-link">Teorías del aprendizaje para la formación en línea</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#teoria-conductista" class="nav-link">Teoría conductista</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#teoria-cognitivista" class="nav-link">Teoría Cognitivista</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#teoria-constructivista" class="nav-link">Teoría Constructivista</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#teoria-conectivista" class="nav-link">Teoría conectivista</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="principios-basicos-de-planeacion-de-proyectos-educativos">Principios básicos de planeación de proyectos educativos<a class="headerlink" href="#principios-basicos-de-planeacion-de-proyectos-educativos" title="Permanent link">&para;</a></h1>
+<div class="toc">
+<ul>
+<li><a href="#principios-basicos-de-planeacion-de-proyectos-educativos">Principios básicos de planeación de proyectos educativos</a><ul>
+<li><a href="#planificacion-de-un-proyecto">Planificación de un proyecto</a></li>
+<li><a href="#etapas-de-un-proyecto">Etapas de un proyecto</a></li>
+<li><a href="#objetivos">Objetivos</a><ul>
+<li><a href="#la-importancia-de-los-objetivos">La importancia de los objetivos</a></li>
+<li><a href="#estructura-del-objetivo">Estructura del objetivo</a></li>
+</ul>
+</li>
+<li><a href="#cronograma">Cronograma</a></li>
+</ul>
+</li>
+<li><a href="#diseno-instruccional">Diseño instruccional</a></li>
+<li><a href="#teorias-del-aprendizaje-para-la-formacion-en-linea">Teorías del aprendizaje para la formación en línea</a><ul>
+<li><a href="#teoria-conductista">Teoría conductista</a></li>
+<li><a href="#teoria-cognitivista">Teoría Cognitivista</a></li>
+<li><a href="#teoria-constructivista">Teoría Constructivista</a></li>
+<li><a href="#teoria-conectivista">Teoría conectivista</a><ul>
+<li><a href="#tabla-comparativa-de-teorias-del-aprendizaje-por-niveles">Tabla comparativa de teorías del aprendizaje por niveles</a></li>
+<li><a href="#tipos-de-actividades-por-teoria-del-aprendizaje">Tipos de actividades por teoría del aprendizaje</a></li>
+<li><a href="#enfoque-practico">Enfoque práctico</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+<h2 id="planificacion-de-un-proyecto">Planificación de un proyecto<a class="headerlink" href="#planificacion-de-un-proyecto" title="Permanent link">&para;</a></h2>
+<p>Un proyecto es el conjunto de actividades que se proponen realizar de una manera articulada entre sí, con el fin de producir determinados bienes o servicios, capaces de satisfacer necesidades o de resolver problemas dentro de los límites de un presupuesto, periodo o criterios dados.</p>
+<p>Por lo tanto, planificar un proyecto se refiere al diseño de acciones orientadas a la consecución de determinados propósitos, procurando utilizar racionalmente los recursos disponibles.</p>
+<h2 id="etapas-de-un-proyecto">Etapas de un proyecto<a class="headerlink" href="#etapas-de-un-proyecto" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Análisis de la situación educativa: Analizar las necesidades de los alumnos, participantes, público.</li>
+<li>Selección y definición del problema: Asegura que el problema está bien delimitado.</li>
+<li>Definición de los objetivos del proyecto: Sabes hacia dónde se dirige el proyecto y lo que se espera obtener o lograr.</li>
+<li>Justificación del proyecto: Razones por las que se considera necesario implementar el proyecto.</li>
+<li>Planificación de las acciones (Cronograma de trabajo): Lista de actividades o tareas con las fechas previstas de comienzo y final.</li>
+<li>Requisitos materiales y tecnológicos: Adicionales que necesitará el participante para realizar las actividades del curso.</li>
+<li>Evaluación: Recurso para constatar un tipo de formación especifica.</li>
+</ul>
+<h2 id="objetivos">Objetivos<a class="headerlink" href="#objetivos" title="Permanent link">&para;</a></h2>
+<p>El propósito central del proyecto esta definido por los objetivos de aprendizaje.</p>
+<p>El éxito en el diseño de un curso radica en la precisión del objetivo, en términos tales que permitan verificar, al finalizar si éste ha cumplido.</p>
+<p>Cuando se ha seleccionado correctamente un objetivo, es posible describir el cambio de conducta que se desea, o lo que el participante será capaz de hacer después de haber cumplido satisfactoriamente con el proceso de enseñanza-aprendizaje.</p>
+<h3 id="la-importancia-de-los-objetivos">La importancia de los objetivos<a class="headerlink" href="#la-importancia-de-los-objetivos" title="Permanent link">&para;</a></h3>
+<p>Un objetivo, es la descripción de la conducta final esperada en el participante o capacitando deberá mostrar al término del curso.</p>
+<p>El objetivo general se logra al identificar y lograr los objetivos específicos y cumplirlos.</p>
+<h3 id="estructura-del-objetivo">Estructura del objetivo<a class="headerlink" href="#estructura-del-objetivo" title="Permanent link">&para;</a></h3>
+<p>Sujeto: ¿Quién?</p>
+<p>Acción o comportamiento: ¿Cuándo? ¿Qué?</p>
+<p>Condición de operación: ¿Cómo? ¿Para qué?</p>
+<h2 id="cronograma">Cronograma<a class="headerlink" href="#cronograma" title="Permanent link">&para;</a></h2>
+<p>Organización de todas las actividades del proyecto en base al tiempo y a sus dependencias. Define la fecha de comienzo y final de cada actividad.</p>
+<h1 id="diseno-instruccional">Diseño instruccional<a class="headerlink" href="#diseno-instruccional" title="Permanent link">&para;</a></h1>
+<p>Los modelos de diseño instruccional se fundamentan y planifican en la teoría del aprendizaje que se asumía en cada momento. Por lo tanto, se plantean cuatro generaciones en los modelos de diseño instruccional atendiendo a las teorías de aprendizaje en las que se sustentan: </p>
+<ul>
+<li>Conectivismo</li>
+<li>Conductismo</li>
+<li>Constructivismo</li>
+<li>Cognitivismo</li>
+</ul>
+<h1 id="teorias-del-aprendizaje-para-la-formacion-en-linea">Teorías del aprendizaje para la formación en línea<a class="headerlink" href="#teorias-del-aprendizaje-para-la-formacion-en-linea" title="Permanent link">&para;</a></h1>
+<p>Las teorías involucradas en los procesos de diseño de cursos ayudan a comprender, predecir y controlar el comportamiento humano, elaborando a su vez estrategias de aprendizaje y tratando de explicar cómo los sujetos acceden al conocimiento. Su objetivo de estudio se centra en la adquisición de destrezas y habilidades de razonamiento y en la adquisición de conceptos.</p>
+<h2 id="teoria-conductista">Teoría conductista<a class="headerlink" href="#teoria-conductista" title="Permanent link">&para;</a></h2>
+<p>Los modelos que tienen su funcionamiento en el conductismo, son lineales, sistemáticos y prescriptivos; se enfocan en los conocimientos y destrezas académicas y en los objetivos de aprendizaje observables y medibles.</p>
+<p>En la teoría que sustenta los cambios observables de la conducta del sujeto. Se enfoca fundamentalmente en la repetición de patrones de conducta hasta que estos se realicen de manera automática.</p>
+<h2 id="teoria-cognitivista">Teoría Cognitivista<a class="headerlink" href="#teoria-cognitivista" title="Permanent link">&para;</a></h2>
+<p>Esta teoría se basa en los procesos que tienen lugar atrás de los cambios de conducta.</p>
+<p>Estos cambios son observados para usarse como indicadores para entender lo que está pasando en la mente del que aprende.</p>
+<h2 id="teoria-constructivista">Teoría Constructivista<a class="headerlink" href="#teoria-constructivista" title="Permanent link">&para;</a></h2>
+<p>El alumno puede construir su propio conocimiento a través de sus necesidades e intereses y según su ritmo particular para interactuar con el entorno.</p>
+<p>Según la teoría, el aprendizaje se realiza cuando el alumno ha elaborado activamente su propio conocimiento, el cual no necesariamente debe estar basado en el descubrimiento.</p>
+<h2 id="teoria-conectivista">Teoría conectivista<a class="headerlink" href="#teoria-conectivista" title="Permanent link">&para;</a></h2>
+<p>Esta teoría surge del impacto de la tecnología en el aprendizaje. Es la integración de los principios del caos que señala la interrupción de la posibilidad de predecir, que la realidad depende de un sinfín de circunstancias inciertas, que lo que se produce en un lado repercute en otro y que el reto del que aprende está en descubrir patrones escondidos del significado que ya existe.</p>
+<h3 id="tabla-comparativa-de-teorias-del-aprendizaje-por-niveles">Tabla comparativa de teorías del aprendizaje por niveles<a class="headerlink" href="#tabla-comparativa-de-teorias-del-aprendizaje-por-niveles" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th><strong>Teoría</strong></th>
+<th><strong>Nivel básico</strong></th>
+<th><strong>Nivel intermedio</strong></th>
+<th><strong>Nivel avanzado</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Conductista</strong></td>
+<td>- Identificar conceptos mediante cuestionarios   - Resolver ejercicios simples repetitivos</td>
+<td>- Resolver problemas con mayor dificultad y tiempo limitado   - Prácticas guiadas con menor apoyo</td>
+<td>- Automatizar procedimientos complejos   - Evaluaciones cronometradas con alta precisión</td>
+</tr>
+<tr>
+<td><strong>Cognitivista</strong></td>
+<td>- Elaborar resúmenes o esquemas básicos   - Identificar partes de un sistema</td>
+<td>- Explicar procesos paso a paso   - Relacionar conceptos mediante mapas conceptuales</td>
+<td>- Analizar y justificar soluciones   - Transferir conocimientos a nuevos problemas</td>
+</tr>
+<tr>
+<td><strong>Constructivista</strong></td>
+<td>- Explorar ejemplos guiados   - Manipular simuladores con instrucciones</td>
+<td>- Resolver problemas reales en equipo   - Diseñar soluciones simples (ej. circuitos)</td>
+<td>- Desarrollar proyectos completos   - Proponer soluciones innovadoras y argumentadas</td>
+</tr>
+<tr>
+<td><strong>Conectivista</strong></td>
+<td>- Buscar información básica en internet   - Seguir tutoriales digitales</td>
+<td>- Comparar fuentes y seleccionar información relevante   - Participar en foros</td>
+<td>- Crear contenido digital propio (videos, blogs)   - Construir redes de aprendizaje y colaboración</td>
+</tr>
+</tbody>
+</table>
+<h3 id="tipos-de-actividades-por-teoria-del-aprendizaje">Tipos de actividades por teoría del aprendizaje<a class="headerlink" href="#tipos-de-actividades-por-teoria-del-aprendizaje" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th><strong>Teoría</strong></th>
+<th><strong>Tipo de actividades que se pueden abordar</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Conductista</strong></td>
+<td>- Ejercicios repetitivos y mecanización de procedimientos   - Cuestionarios estructurados (opción múltiple, verdadero/falso)   - Prácticas guiadas paso a paso   - Evaluaciones objetivas con resultados medibles   - Actividades de refuerzo (premios, calificaciones)</td>
+</tr>
+<tr>
+<td><strong>Cognitivista</strong></td>
+<td>- Análisis y resolución de problemas   - Elaboración de mapas conceptuales y esquemas   - Actividades de comprensión lectora técnica   - Clasificación y organización de información   - Explicación de procesos y procedimientos</td>
+</tr>
+<tr>
+<td><strong>Constructivista</strong></td>
+<td>- Aprendizaje basado en proyectos   - Resolución de problemas reales o contextualizados   - Simulaciones y experimentación (laboratorio o software)   - Trabajo colaborativo   - Actividades de descubrimiento guiado</td>
+</tr>
+<tr>
+<td><strong>Conectivista</strong></td>
+<td>- Búsqueda, selección y curaduría de información en línea   - Participación en comunidades digitales   - Uso de plataformas tecnológicas y simuladores   - Creación de contenido digital (videos, blogs, infografías)   - Aprendizaje en red y colaboración en línea</td>
+</tr>
+</tbody>
+</table>
+<h3 id="enfoque-practico">Enfoque práctico<a class="headerlink" href="#enfoque-practico" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Conductista</strong> → Ideal para dominar procedimientos (ej. cálculos eléctricos)</li>
+<li><strong>Cognitivista</strong> → Ideal para comprender y analizar</li>
+<li><strong>Constructivista</strong> → Ideal para aplicar en contextos reales</li>
+<li><strong>Conectivista</strong> → Ideal para aprendizaje digital y autónomo</li>
+</ul>
+<p>Teorías del aprendizaje para la formación en línea
+$$
+\begin{cases}
+2x + 3y = 10 \
+4x - y = 5
+\end{cases}
+$$</p>
+<p>$$
+f(x)=\frac{1}{\sigma\sqrt{2\pi}}
+e^{-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^2}
+$$</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+                <p>© 2026 en adelante, <a href="https://electricalwiresizes.org/">ElectricalWireSizes</a></p>
+            Desarrollador por Marco Polo Jácome Toss
+        </footer>
+        <script src="../../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "../..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../../js/base.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+        <script src="../../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

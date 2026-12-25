@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Potencia en sistemas eléctricos de corriente alterna - ElectricalWireSizes</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/atelier-forest-light.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/scilab.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/lisp.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/php.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/python.min.js"></script>
+        <script>hljs.highlightAll();</script>
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-1DT6VLCNRN"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+
+          gtag('config', "G-1DT6VLCNRN");
+        </script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <a class="navbar-brand" href="..">ElectricalWireSizes</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Inicio</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Libro</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="https://play.google.com/store/books/details/?id=DKZ9EQAAQBAJ" class="dropdown-item">Digital ElectricalWireSizes 0.1.31</a>
+</li>
+                                    
+<li>
+    <a href="https://www.amazon.com.mx/ElectricalWireSizes-0-1-31-Dimensionamiento-Circuitos-Alimentadores/dp/6072964648/" class="dropdown-item">Impreso ElectricalWireSizes 0.1.31</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Tutorial</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../tutorial_ews0131/01/" class="dropdown-item">¿Qué es python?</a>
+</li>
+                                    
+<li>
+    <a href="../tutorial_ews0131/02/" class="dropdown-item">Instalación de Python</a>
+</li>
+                                    
+<li>
+    <a href="../tutorial_ews0131/03/" class="dropdown-item">Alternativas para usar Python 3</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Documentos</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../01/" class="dropdown-item">Dimensionamiento del calibre eléctrico</a>
+</li>
+                                    
+<li>
+    <a href="../02/" class="dropdown-item">GFCI / AFCI</a>
+</li>
+                                    
+<li>
+    <a href="../03/" class="dropdown-item">Dimensionamiento y protección del cableado eléctrico</a>
+</li>
+                                    
+<li>
+    <a href="./" class="dropdown-item active" aria-current="page">Potencia en sistemas eléctricos de corriente alterna</a>
+</li>
+                                    
+<li>
+    <a href="../05/" class="dropdown-item">460-8 Conductores para banco de capacitores</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a href="https://ko-fi.com/jacometoss#" class="nav-link">Donar</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../03/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../05/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="2"><a href="#potencia-en-sistemas-electricos-de-corriente-alterna" class="nav-link">Potencia en Sistemas Eléctricos de Corriente Alterna</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<p><img alt="ElectricalWireSizes" src="https://raw.githubusercontent.com/jacometoss/PyEWS/56e048a0bba953805fd0509fa18912c166007e63/docs/logoElectricalWireSizes.svg" /></p>
+<p><a href="https://badge.fury.io/py/ElectricalWireSizes"><img alt="PyPI version" src="https://badge.fury.io/py/ElectricalWireSizes.svg" /></a> <a href="https://pepy.tech/project/electricalwiresizes"><img alt="Downloads" src="https://static.pepy.tech/personalized-badge/electricalwiresizes?period=total&amp;units=none&amp;left_color=grey&amp;right_color=blue&amp;left_text=Downloads" /></a> <a href="https://pepy.tech/project/electricalwiresizes"><img alt="Downloads" src="https://pepy.tech/badge/electricalwiresizes/month" /></a> <a href="https://pypi.org/project/ElectricalWireSizes/"><img alt="versons of python supported" src="https://img.shields.io/badge/python-3%20%7C%203.5%20%7C%203.6%20%7C%203.7%20%7C%203.8%20%7C%203.9-blue" /></a> <a href="https://codeclimate.com/github/jacometoss/PyEWS/maintainability"><img alt="Maintainability" src="https://api.codeclimate.com/v1/badges/27c48038801ee954796d/maintainability" /></a> <a href="https://www.codacy.com/gh/jacometoss/PyEWS/dashboard?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=jacometoss/PyEWS&amp;utm_campaign=Badge_Grade"><img alt="Codacy Badge" src="https://app.codacy.com/project/badge/Grade/8d8575adf7e149999e6bc84c657fc94e" /></a></p>
+<h2 id="potencia-en-sistemas-electricos-de-corriente-alterna">Potencia en Sistemas Eléctricos de Corriente Alterna<a class="headerlink" href="#potencia-en-sistemas-electricos-de-corriente-alterna" title="Permanent link">&para;</a></h2>
+<p>En los sistemas de corriente alterna (<strong>CA</strong>), la potencia se descompone en tres componentes fundamentales: <strong>activa (P)</strong>, <strong>reactiva (Q)</strong> y <strong>aparente (S)</strong>. Esta clasificación aplica tanto para sistemas <strong>monofásicos</strong> como <strong>trifásicos</strong>, aunque sus fórmulas varían ligeramente.</p>
+<p>La <strong>potencia activa</strong> es la energía que realmente se convierte en trabajo útil, como luz, calor o movimiento; la <strong>potencia reactiva</strong>, aunque no realiza trabajo directo, es indispensable para mantener los campos electromagnéticos en equipos inductivos o capacitivos; y la <strong>potencia aparente</strong> representa la combinación total de la potencia activa y reactiva, reflejando la demanda completa que la fuente debe suministrar para alimentar la carga.</p>
+<h3 id="tipos-de-potencia">Tipos de potencia<a class="headerlink" href="#tipos-de-potencia" title="Permanent link">&para;</a></h3>
+<p>A continuación, en la <strong>Tabla 1</strong>, se presenta un resumen de los distintos tipos de potencia en corriente alterna, junto con sus respectivas unidades de medida.</p>
+<table>
+<thead>
+<tr>
+<th>Tipo de potencia</th>
+<th style="text-align: center;">Símbolo</th>
+<th>Unidad</th>
+<th>¿Para qué sirve?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Activa (Real)</td>
+<td style="text-align: center;">P</td>
+<td>Watts (W)</td>
+<td>Hace el <strong>trabajo útil</strong>: iluminación, calor y movimiento.</td>
+</tr>
+<tr>
+<td>Reactiva</td>
+<td style="text-align: center;">Q</td>
+<td>Voltios-Amperios Reactivos (VAR)</td>
+<td><strong>No genera trabajo útil directamente</strong>, pero es necesaria para crear campos magnéticos en motores, transformadores y bobinas.</td>
+</tr>
+<tr>
+<td>Aparente</td>
+<td style="text-align: center;">S</td>
+<td>Voltios-Amperios (VA)</td>
+<td>Representa la <strong>combinación total</strong> de la potencia activa y reactiva. Se utiliza para dimensionar cables, interruptores, transformadores y otros equipos.</td>
+</tr>
+</tbody>
+</table>
+<p><em>Tabla 1. Tipos de potencia en sistemas eléctricos de corriente alterna.</em></p>
+<h3 id="potencia-en-sistemas-monofasicos">Potencia en sistemas monofásicos<a class="headerlink" href="#potencia-en-sistemas-monofasicos" title="Permanent link">&para;</a></h3>
+<p>Los sistemas monofásicos se utilizan principalmente en:</p>
+<ul>
+<li>Hogares y oficinas.</li>
+<li>Pequeños comercios.</li>
+<li>Cargas ligeras.</li>
+</ul>
+<p>En un sistema monofásico de corriente alterna, las fórmulas más comunes para calcular las diferentes formas de potencia son las siguientes.</p>
+<p>Potencia aparente</p>
+<p>La <strong>potencia aparente</strong> es fundamental en los sistemas eléctricos porque representa la <strong>cantidad total de energía eléctrica que la fuente debe suministrar</strong> para alimentar una carga, considerando tanto la potencia que se convierte en trabajo útil como la asociada a los componentes reactivos.</p>
+<p>$$
+S = V \cdot I
+$$</p>
+<p>Donde:</p>
+<ul>
+<li>$S$ = potencia aparente, en <strong>VA</strong>.</li>
+<li>$V$ = tensión eléctrica, en <strong>V</strong>.</li>
+<li>$I$ = corriente eléctrica, en <strong>A</strong>.</li>
+</ul>
+<h3 id="potencia-activa">Potencia activa<a class="headerlink" href="#potencia-activa" title="Permanent link">&para;</a></h3>
+<p>La <strong>potencia activa</strong>, también llamada <strong>potencia real</strong> o <strong>potencia útil</strong>, es la potencia que realmente se transforma en trabajo o calor dentro de una carga eléctrica.</p>
+<p>$$
+P = V \cdot I \cdot \cos(\varphi)
+$$</p>
+<p>Donde:</p>
+<ul>
+<li>$P$ = potencia activa, en <strong>W</strong>.</li>
+<li>$V$ = tensión eléctrica, en <strong>V</strong>.</li>
+<li>$I$ = corriente eléctrica, en <strong>A</strong>.</li>
+<li>$\cos(\varphi)$ = factor de potencia.</li>
+</ul>
+<h3 id="potencia-reactiva">Potencia reactiva<a class="headerlink" href="#potencia-reactiva" title="Permanent link">&para;</a></h3>
+<p>La <strong>potencia reactiva</strong> no realiza trabajo útil directamente, pero es fundamental en los sistemas de corriente alterna para mantener el funcionamiento de dispositivos con componentes inductivos o capacitivos, como motores, transformadores y bobinas.</p>
+<p>$$
+Q = V \cdot I \cdot \sin(\varphi)
+$$</p>
+<p>Donde:</p>
+<ul>
+<li>$Q$ = potencia reactiva, en <strong>VAR</strong>.</li>
+<li>$V$ = tensión eléctrica, en <strong>V</strong>.</li>
+<li>$I$ = corriente eléctrica, en <strong>A</strong>.</li>
+<li>$\sin(\varphi)$ = componente reactiva asociada al ángulo de fase.</li>
+</ul>
+<h3 id="relacion-entre-las-tres-potencias">Relación entre las tres potencias<a class="headerlink" href="#relacion-entre-las-tres-potencias" title="Permanent link">&para;</a></h3>
+<p>Las tres formas de potencia se relacionan mediante el <strong>triángulo de potencias</strong>:</p>
+<p>$$
+S^2 = P^2 + Q^2
+$$</p>
+<p>De esta relación también se obtiene:</p>
+<p>$$
+S = \sqrt{P^2 + Q^2}
+$$</p>
+<p>Esta expresión permite determinar la potencia aparente cuando se conocen la potencia activa y la potencia reactiva.</p>
+<hr />
+<h3 id="potencia-en-sistemas-trifasicos">Potencia en sistemas trifásicos<a class="headerlink" href="#potencia-en-sistemas-trifasicos" title="Permanent link">&para;</a></h3>
+<p>Los sistemas trifásicos se utilizan principalmente en:</p>
+<ul>
+<li>Industrias.</li>
+<li>Máquinas de gran potencia.</li>
+<li>Motores eléctricos grandes.</li>
+<li>Sistemas de distribución y transmisión de energía eléctrica.</li>
+</ul>
+<p>En un sistema trifásico balanceado de corriente alterna, las fórmulas más comunes para calcular las diferentes formas de potencia son las siguientes.</p>
+<h4 id="potencia-aparente">Potencia aparente<a class="headerlink" href="#potencia-aparente" title="Permanent link">&para;</a></h4>
+<p>$$
+S = \sqrt{3} \cdot V_L \cdot I_L
+$$</p>
+<h4 id="potencia-activa_1">Potencia activa<a class="headerlink" href="#potencia-activa_1" title="Permanent link">&para;</a></h4>
+<p>$$
+P = \sqrt{3} \cdot V_L \cdot I_L \cdot \cos(\varphi)
+$$</p>
+<h4 id="potencia-reactiva_1">Potencia reactiva<a class="headerlink" href="#potencia-reactiva_1" title="Permanent link">&para;</a></h4>
+<p>$$
+Q = \sqrt{3} \cdot V_L \cdot I_L \cdot \sin(\varphi)
+$$</p>
+<p>Donde:</p>
+<ul>
+<li>$S$ = potencia aparente, en <strong>VA</strong>.</li>
+<li>$P$ = potencia activa, en <strong>W</strong>.</li>
+<li>$Q$ = potencia reactiva, en <strong>VAR</strong>.</li>
+<li>$V_L$ = tensión de línea, en <strong>V</strong>.</li>
+<li>$I_L$ = corriente de línea, en <strong>A</strong>.</li>
+<li>$\varphi$ = ángulo de desfase entre la tensión y la corriente.</li>
+</ul>
+<h4 id="relacion-entre-las-tres-potencias_1">Relación entre las tres potencias<a class="headerlink" href="#relacion-entre-las-tres-potencias_1" title="Permanent link">&para;</a></h4>
+<p>Al igual que en los sistemas monofásicos:</p>
+<p>$$
+S^2 = P^2 + Q^2
+$$</p>
+<p>o bien:</p>
+<p>$$
+S = \sqrt{P^2 + Q^2}
+$$</p>
+<h3 id="por-que-aparece-la-raiz-de-3">¿Por qué aparece la raíz de 3?<a class="headerlink" href="#por-que-aparece-la-raiz-de-3" title="Permanent link">&para;</a></h3>
+<p>La presencia de la <strong>raíz de 3 ($\sqrt{3}$)</strong> en las fórmulas de potencia de los sistemas <strong>trifásicos balanceados</strong> se debe a la relación existente entre las tensiones de línea y de fase, así como entre las corrientes de línea y de fase, dependiendo de la configuración utilizada.</p>
+<p>En una conexión <strong>estrella (Y)</strong>:</p>
+<p>$$
+V_L = \sqrt{3} \cdot V_F
+$$</p>
+<p>$$
+I_L = I_F
+$$</p>
+<p>En una conexión <strong>delta (Δ)</strong>:</p>
+<p>$$
+V_L = V_F
+$$</p>
+<p>$$
+I_L = \sqrt{3} \cdot I_F
+$$</p>
+<p>Por esta razón, cuando las expresiones de potencia se desarrollan utilizando magnitudes de línea, aparece el factor $\sqrt{3}$.</p>
+<hr />
+<h3 id="sistemas-trifasicos-con-conexion-estrella-y">Sistemas trifásicos con conexión estrella (Y)<a class="headerlink" href="#sistemas-trifasicos-con-conexion-estrella-y" title="Permanent link">&para;</a></h3>
+<p>En los sistemas trifásicos con conexión <strong>estrella (Y)</strong>, las tres fases tienen uno de sus extremos conectados a un punto común denominado <strong>punto neutro</strong>.</p>
+<p>Dependiendo de la configuración del sistema, este punto puede estar conectado a un <strong>conductor neutro</strong>. Por ello, un sistema trifásico en estrella puede operar con tres conductores de línea y, cuando se requiere el neutro, un cuarto conductor.</p>
+<p>En esta configuración, la <strong>tensión de línea</strong> —medida entre dos fases— es diferente de la <strong>tensión de fase</strong> —medida entre una fase y el neutro—.</p>
+<p>La relación entre ambas es:</p>
+<p>$$
+V_L = \sqrt{3} \cdot V_F
+$$</p>
+<p>En cuanto a la corriente:</p>
+<p>$$
+I_L = I_F
+$$</p>
+<p>Por lo tanto, en una conexión estrella:</p>
+<ul>
+<li>La <strong>tensión de línea</strong> es $\sqrt{3}$ veces la tensión de fase.</li>
+<li>La <strong>corriente de línea</strong> es igual a la corriente de fase.</li>
+</ul>
+<hr />
+<h3 id="sistemas-trifasicos-con-conexion-delta">Sistemas trifásicos con conexión delta (Δ)<a class="headerlink" href="#sistemas-trifasicos-con-conexion-delta" title="Permanent link">&para;</a></h3>
+<p>En los sistemas trifásicos con conexión <strong>triángulo o delta (Δ)</strong>, las tres cargas o impedancias se conectan formando un circuito cerrado.</p>
+<p>Generalmente se utilizan <strong>tres conductores de línea</strong> y no se requiere un conductor neutro para alimentar una carga conectada en delta.</p>
+<p>En esta configuración, la <strong>tensión de línea</strong> es igual a la <strong>tensión de fase</strong>, debido a que cada elemento de la carga se encuentra conectado directamente entre dos conductores de línea.</p>
+<p>Por lo tanto:</p>
+<p>$$
+V_L = V_F
+$$</p>
+<p>En cuanto a la corriente, la corriente de línea es diferente de la corriente de fase:</p>
+<p>$$
+I_L = \sqrt{3} \cdot I_F
+$$</p>
+<p>Por lo tanto, en una conexión delta:</p>
+<ul>
+<li>La <strong>tensión de línea</strong> es igual a la tensión de fase.</li>
+<li>La <strong>corriente de línea</strong> es $\sqrt{3}$ veces la corriente de fase.</li>
+</ul></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+                <p>© 2026 en adelante, <a href="https://electricalwiresizes.org/">ElectricalWireSizes</a></p>
+            Desarrollador por Marco Polo Jácome Toss
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
